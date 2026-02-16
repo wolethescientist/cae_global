@@ -99,20 +99,34 @@ export function Services() {
                     </motion.div>
 
                     {/* Right: Service Cards */}
-                    <div className="space-y-6">
+                    <motion.div
+                        className="space-y-6"
+                        initial="hidden"
+                        whileInView="visible"
+                        viewport={{ once: true, margin: "-50px" }}
+                        variants={{
+                            hidden: { opacity: 0 },
+                            visible: {
+                                opacity: 1,
+                                transition: {
+                                    staggerChildren: 0.15,
+                                },
+                            },
+                        }}
+                    >
                         {services.map((service, index) => (
                             <motion.div
                                 key={index}
-                                initial={{ opacity: 0, y: 30 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: index * 0.08, duration: 0.5 }}
-                                className="group relative bg-white rounded-2xl p-6 shadow-md hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#d4af37]/20 overflow-hidden"
+                                variants={{
+                                    hidden: { opacity: 0, y: 30 },
+                                    visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
+                                }}
+                                className="group relative bg-white rounded-2xl p-6 shadow-md hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#d4af37]/20 overflow-hidden hover:-translate-y-1"
                             >
                                 <div className="absolute inset-0 bg-gradient-to-br from-[#d4af37]/0 to-[#d4af37]/0 group-hover:from-[#d4af37]/5 group-hover:to-transparent transition-all duration-500" />
 
                                 <div className="relative z-10 flex gap-5">
-                                    <div className="h-14 w-14 rounded-xl bg-[#0a192f] flex items-center justify-center text-[#d4af37] group-hover:bg-[#d4af37] group-hover:text-[#0a192f] transition-all duration-300 shrink-0">
+                                    <div className="h-14 w-14 rounded-xl bg-[#0a192f] flex items-center justify-center text-[#d4af37] group-hover:bg-[#d4af37] group-hover:text-[#0a192f] transition-all duration-300 shrink-0 shadow-lg group-hover:shadow-[#d4af37]/30 group-hover:scale-110">
                                         {service.icon}
                                     </div>
                                     <div>
@@ -126,7 +140,7 @@ export function Services() {
                                 </div>
                             </motion.div>
                         ))}
-                    </div>
+                    </motion.div>
                 </div>
             </div>
         </section>

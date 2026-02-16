@@ -74,14 +74,32 @@ export function Fleet() {
                     </motion.p>
                 </div>
 
-                <div className="grid md:grid-cols-3 gap-8">
+                <motion.div
+                    className="grid md:grid-cols-3 gap-8"
+                    initial="hidden"
+                    whileInView="visible"
+                    viewport={{ once: true, margin: "-50px" }}
+                    variants={{
+                        hidden: { opacity: 0 },
+                        visible: {
+                            opacity: 1,
+                            transition: {
+                                staggerChildren: 0.2,
+                            },
+                        },
+                    }}
+                >
                     {fleet.map((aircraft, index) => (
                         <motion.div
                             key={index}
-                            initial={{ opacity: 0, y: 40 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: index * 0.15, duration: 0.6 }}
+                            variants={{
+                                hidden: { opacity: 0, y: 50 },
+                                visible: {
+                                    opacity: 1,
+                                    y: 0,
+                                    transition: { type: "spring", stiffness: 50, damping: 20 },
+                                },
+                            }}
                             className="group relative rounded-2xl overflow-hidden border border-white/10 hover:border-[#d4af37]/30 transition-all duration-500 bg-white/5 backdrop-blur-sm"
                         >
                             <div className="relative h-56 overflow-hidden">
@@ -117,7 +135,7 @@ export function Fleet() {
                             </div>
                         </motion.div>
                     ))}
-                </div>
+                </motion.div>
 
                 {/* Interior showcase */}
                 <motion.div
