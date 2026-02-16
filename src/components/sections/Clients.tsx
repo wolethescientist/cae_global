@@ -12,7 +12,7 @@ const clients = [
     },
     {
         name: "NSIB",
-        logo: "/images/nigeria-coa.png",
+        logo: "/images/nsib.jpg",
         width: 80,
         height: 80,
     },
@@ -23,22 +23,10 @@ const clients = [
         height: 90,
     },
     {
-        name: "U.S. Customs & Border Protection",
-        logo: "/images/cbp.png",
-        width: 90,
-        height: 90,
-    },
-    {
         name: "U.S. Army",
         logo: "/images/army.png",
         width: 80,
         height: 80,
-    },
-    {
-        name: "U.S. Navy",
-        logo: "/images/navy.png",
-        width: 90,
-        height: 90,
     },
 ];
 
@@ -60,7 +48,7 @@ export function Clients() {
                     {clients.map((client, index) => (
                         <div
                             key={index}
-                            className="flex flex-col items-center justify-center gap-4 min-w-[200px] grayscale hover:grayscale-0 transition-all duration-500 opacity-70 hover:opacity-100"
+                            className="flex flex-col items-center justify-center gap-4 min-w-[200px] transition-all duration-500"
                         >
                             <div className="relative h-24 w-24 flex items-center justify-center">
                                 <Image
@@ -81,7 +69,7 @@ export function Clients() {
                     {clients.map((client, index) => (
                         <div
                             key={`dup-${index}`}
-                            className="flex flex-col items-center justify-center gap-4 min-w-[200px] grayscale hover:grayscale-0 transition-all duration-500 opacity-70 hover:opacity-100"
+                            className="flex flex-col items-center justify-center gap-4 min-w-[200px] transition-all duration-500"
                         >
                             <div className="relative h-24 w-24 flex items-center justify-center">
                                 <Image
