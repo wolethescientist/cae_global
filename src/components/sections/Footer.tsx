@@ -17,10 +17,10 @@ export function Footer() {
                             className="brightness-0 invert mb-4"
                         />
                         <p className="text-gray-400 leading-relaxed max-w-md text-sm">
-                            CAE Global LLC is a strategic aviation partner committed to
-                            enhancing governance efficiency, economic development, and
-                            sustainable revenue generation through world-class aircraft
-                            services.
+                            CAE Global LLC is a world leader in aviation training, simulation
+                            technology, and strategic aircraft services. We help governments
+                            and organizations achieve operational excellence through
+                            innovation and safety.
                         </p>
                     </div>
 
@@ -30,32 +30,44 @@ export function Footer() {
                             Quick Links
                         </h4>
                         <ul className="space-y-3">
-                            {["Home", "Proposal", "About", "Benefits", "Fleet", "Contact"].map(
-                                (link) => (
-                                    <li key={link}>
-                                        <a
-                                            href={`#${link.toLowerCase()}`}
-                                            className="text-gray-400 hover:text-[#d4af37] text-sm transition-colors"
-                                        >
-                                            {link}
-                                        </a>
-                                    </li>
-                                )
-                            )}
+                            {[
+                                "Home",
+                                "About",
+                                "Services",
+                                "Fleet",
+                                "Clients",
+                                "Contact",
+                            ].map((link) => (
+                                <li key={link}>
+                                    <a
+                                        href={`#${link.toLowerCase()}`}
+                                        className="text-gray-400 hover:text-[#d4af37] text-sm transition-colors"
+                                    >
+                                        {link}
+                                    </a>
+                                </li>
+                            ))}
                         </ul>
                     </div>
 
                     {/* Address */}
                     <div>
                         <h4 className="font-bold text-[#d4af37] mb-4 uppercase tracking-wider text-sm">
-                            Addressed To
+                            Headquarters
                         </h4>
-                        <address className="text-gray-400 text-sm not-italic space-y-1">
-                            <p className="font-medium text-white">His Excellency,</p>
-                            <p>Monday Okpebholo</p>
-                            <p>Executive Governor of Edo State</p>
-                            <p>Government House, Benin City</p>
+                        <address className="text-gray-400 text-sm not-italic space-y-1 mb-6">
+                            <p>4908 Tampa West Blvd</p>
+                            <p>Tampa, FL 33619</p>
+                            <p>United States of America</p>
                         </address>
+
+                        <h4 className="font-bold text-[#d4af37] mb-2 uppercase tracking-wider text-sm">
+                            Contact
+                        </h4>
+                        <div className="text-gray-400 text-sm space-y-1">
+                            <p>info@caegloballlc.com</p>
+                            <p>+1 (813) 885-7481</p>
+                        </div>
                     </div>
                 </div>
 
@@ -66,7 +78,8 @@ export function Footer() {
                         reserved.
                     </p>
                     <p className="text-gray-600 text-xs">
-                        Strategic Aviation Partner | United States of America
+                        Aviation Training &bull; Simulation &bull; Aircraft Services &bull;
+                        Tampa, FL, USA
                     </p>
                 </div>
             </div>

@@ -9,7 +9,7 @@ const fleet = [
         title: "Global Express",
         subtitle: "Long-Range Business Jet",
         description:
-            "Ultra-long-range capability with intercontinental reach, perfect for international government delegations.",
+            "Ultra-long-range capability with intercontinental reach, ideal for executive government and corporate delegations.",
         specs: ["Range: 6,000nm", "Passengers: 13-19", "Speed: Mach 0.89"],
     },
     {
@@ -17,7 +17,7 @@ const fleet = [
         title: "Challenger 650",
         subtitle: "Super Midsize Jet",
         description:
-            "Ideal balance of range, comfort, and performance for domestic and regional routes.",
+            "The perfect balance of range, comfort, and performance for domestic and regional operations.",
         specs: ["Range: 4,000nm", "Passengers: 10-12", "Speed: Mach 0.85"],
     },
     {
@@ -25,7 +25,7 @@ const fleet = [
         title: "Citation Sovereign+",
         subtitle: "Midsize Business Jet",
         description:
-            "Versatile aircraft for regional charter services and short-haul government operations.",
+            "Versatile aircraft for regional charter services and short-haul operations with excellent runway performance.",
         specs: ["Range: 3,200nm", "Passengers: 8-12", "Speed: Mach 0.80"],
     },
 ];
@@ -36,7 +36,6 @@ export function Fleet() {
             id="fleet"
             className="py-24 bg-[#0a192f] text-white relative overflow-hidden"
         >
-            {/* Subtle pattern */}
             <div
                 className="absolute inset-0 opacity-[0.03]"
                 style={{
@@ -52,7 +51,7 @@ export function Fleet() {
                         viewport={{ once: true }}
                         className="text-[#d4af37] font-bold tracking-widest uppercase mb-4 block text-sm"
                     >
-                        Proposed Fleet
+                        Our Fleet
                     </motion.span>
                     <motion.h2
                         initial={{ opacity: 0, y: 20 }}
@@ -69,7 +68,7 @@ export function Fleet() {
                         transition={{ delay: 0.1 }}
                         className="text-lg text-gray-400 max-w-2xl mx-auto"
                     >
-                        Our proposed fleet includes modern, fuel-efficient aircraft
+                        We operate and manage a fleet of modern, fuel-efficient aircraft
                         configured for executive travel, charter services, and cargo
                         operations.
                     </motion.p>
@@ -85,7 +84,6 @@ export function Fleet() {
                             transition={{ delay: index * 0.15, duration: 0.6 }}
                             className="group relative rounded-2xl overflow-hidden border border-white/10 hover:border-[#d4af37]/30 transition-all duration-500 bg-white/5 backdrop-blur-sm"
                         >
-                            {/* Image */}
                             <div className="relative h-56 overflow-hidden">
                                 <Image
                                     src={aircraft.image}
@@ -93,11 +91,9 @@ export function Fleet() {
                                     fill
                                     className="object-cover group-hover:scale-110 transition-transform duration-700"
                                 />
-                                {/* Shine overlay */}
                                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
                             </div>
 
-                            {/* Content */}
                             <div className="p-6">
                                 <h3 className="text-xl font-bold text-white mb-1 group-hover:text-[#d4af37] transition-colors">
                                     {aircraft.title}
@@ -108,7 +104,6 @@ export function Fleet() {
                                 <p className="text-gray-400 text-sm mb-4 leading-relaxed">
                                     {aircraft.description}
                                 </p>
-                                {/* Specs */}
                                 <div className="flex flex-wrap gap-2">
                                     {aircraft.specs.map((spec, i) => (
                                         <span
@@ -141,7 +136,9 @@ export function Fleet() {
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#0a192f] to-transparent" />
                         <div className="absolute bottom-6 left-6">
-                            <h3 className="text-xl font-bold text-white">Luxury Interiors</h3>
+                            <h3 className="text-xl font-bold text-white">
+                                Luxury Interiors
+                            </h3>
                             <p className="text-gray-300 text-sm">
                                 Executive-class cabins for comfort and productivity
                             </p>
@@ -149,18 +146,18 @@ export function Fleet() {
                     </div>
                     <div className="relative h-72 rounded-2xl overflow-hidden border border-white/10">
                         <Image
-                            src="/images/jet-cockpit.jpg"
-                            alt="Advanced cockpit"
+                            src="/images/jet-luxury.jpg"
+                            alt="Premium aircraft experience"
                             fill
                             className="object-cover hover:scale-105 transition-transform duration-700"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#0a192f] to-transparent" />
                         <div className="absolute bottom-6 left-6">
                             <h3 className="text-xl font-bold text-white">
-                                Advanced Avionics
+                                Premium Experience
                             </h3>
                             <p className="text-gray-300 text-sm">
-                                State-of-the-art cockpit technology for maximum safety
+                                Unmatched comfort for every journey
                             </p>
                         </div>
                     </div>

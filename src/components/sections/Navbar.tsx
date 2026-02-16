@@ -7,10 +7,10 @@ import Image from "next/image";
 
 const navLinks = [
     { label: "Home", href: "#home" },
-    { label: "Proposal", href: "#proposal" },
     { label: "About", href: "#about" },
-    { label: "Benefits", href: "#benefits" },
+    { label: "Services", href: "#services" },
     { label: "Fleet", href: "#fleet" },
+    { label: "Clients", href: "#clients" },
     { label: "Contact", href: "#contact" },
 ];
 
@@ -35,7 +35,6 @@ export function Navbar() {
                 }`}
         >
             <div className="container mx-auto px-6 flex items-center justify-between">
-                {/* Logo */}
                 <a href="#home" className="flex items-center gap-3 group">
                     <Image
                         src="/images/cae-logo.svg"
@@ -46,7 +45,6 @@ export function Navbar() {
                     />
                 </a>
 
-                {/* Desktop Nav */}
                 <div className="hidden md:flex items-center gap-8">
                     {navLinks.map((link) => (
                         <a
@@ -65,7 +63,6 @@ export function Navbar() {
                     </a>
                 </div>
 
-                {/* Mobile Toggle */}
                 <button
                     onClick={() => setMobileOpen(!mobileOpen)}
                     className="md:hidden text-white"
@@ -75,7 +72,6 @@ export function Navbar() {
                 </button>
             </div>
 
-            {/* Mobile Menu */}
             <AnimatePresence>
                 {mobileOpen && (
                     <motion.div

@@ -10,7 +10,12 @@ interface CounterProps {
     duration?: number;
 }
 
-function Counter({ end, suffix = "", prefix = "", duration = 2 }: CounterProps) {
+function Counter({
+    end,
+    suffix = "",
+    prefix = "",
+    duration = 2,
+}: CounterProps) {
     const [count, setCount] = useState(0);
     const ref = useRef<HTMLSpanElement>(null);
     const isInView = useInView(ref, { once: true });
@@ -20,7 +25,10 @@ function Counter({ end, suffix = "", prefix = "", duration = 2 }: CounterProps) 
         let startTime: number | null = null;
         const animate = (timestamp: number) => {
             if (!startTime) startTime = timestamp;
-            const progress = Math.min((timestamp - startTime) / (duration * 1000), 1);
+            const progress = Math.min(
+                (timestamp - startTime) / (duration * 1000),
+                1
+            );
             setCount(Math.floor(progress * end));
             if (progress < 1) requestAnimationFrame(animate);
         };
@@ -36,19 +44,25 @@ function Counter({ end, suffix = "", prefix = "", duration = 2 }: CounterProps) 
     );
 }
 
-const stats = [
-    { value: 150, suffix: "M+", prefix: "$", label: "Projected Annual Revenue" },
-    { value: 5000, suffix: "+", label: "Jobs Created" },
-    { value: 40, suffix: "%", label: "IGR Increase Target" },
-    { value: 12, suffix: "+", label: "Route Destinations" },
+interface StatItem {
+    value: number;
+    suffix: string;
+    label: string;
+    prefix?: string;
+}
+
+const stats: StatItem[] = [
+    { value: 150, suffix: "K+", label: "Pilots Trained Annually" },
+    { value: 340, suffix: "+", label: "Full-Flight Simulators" },
+    { value: 70, suffix: "+", label: "Training Locations" },
+    { value: 40, suffix: "+", label: "Years of Excellence" },
 ];
 
 export function Stats() {
     return (
-        <section className="py-20 bg-gradient-to-r from-pilots-navy via-[#0d2240] to-pilots-navy relative overflow-hidden">
-            {/* Decorative line */}
-            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-pilots-gold/50 to-transparent" />
-            <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-pilots-gold/50 to-transparent" />
+        <section className="py-20 bg-gradient-to-r from-[#0a192f] via-[#0d2240] to-[#0a192f] relative overflow-hidden">
+            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#d4af37]/50 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#d4af37]/50 to-transparent" />
 
             <div className="container mx-auto px-6">
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
@@ -61,7 +75,7 @@ export function Stats() {
                             transition={{ delay: index * 0.1 }}
                             className="text-center"
                         >
-                            <div className="text-4xl md:text-5xl font-bold text-pilots-gold mb-2 font-serif">
+                            <div className="text-4xl md:text-5xl font-bold text-[#d4af37] mb-2 font-serif">
                                 <Counter
                                     end={stat.value}
                                     suffix={stat.suffix}

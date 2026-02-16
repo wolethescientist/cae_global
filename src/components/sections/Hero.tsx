@@ -13,7 +13,7 @@ export function Hero() {
             {/* Background Image */}
             <Image
                 src="/images/hero-jet.jpg"
-                alt="Private jet in flight"
+                alt="Aviation excellence"
                 fill
                 className="object-cover"
                 priority
@@ -34,32 +34,32 @@ export function Hero() {
                     className="max-w-4xl space-y-6"
                 >
                     <h1 className="font-serif text-5xl font-bold leading-[1.1] md:text-7xl lg:text-8xl">
-                        Elevating Edo State
+                        Advancing Aviation
                         <br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#d4af37] via-[#e8c84a] to-[#c0c0c0]">
-                            Through Strategic Aviation
+                            Across the Globe
                         </span>
                     </h1>
 
                     <p className="text-lg text-gray-300 md:text-xl max-w-2xl leading-relaxed">
-                        Proposal for the acquisition of a state-owned aircraft and expansion
-                        of Edo State Airport for sustainable Internally Generated Revenue
-                        (IGR).
+                        CAE Global LLC delivers world-class aviation training, simulation
+                        technology, and strategic aircraft services to governments and
+                        organizations worldwide.
                     </p>
 
                     <div className="flex flex-col gap-4 sm:flex-row pt-4">
                         <a
-                            href="#proposal"
+                            href="#services"
                             className="inline-flex items-center justify-center gap-2 bg-[#d4af37] text-[#0a192f] px-8 py-4 rounded-lg font-bold text-base hover:bg-[#e8c84a] transition-all hover:scale-105 shadow-2xl shadow-[#d4af37]/20"
                         >
-                            Explore Proposal
+                            Our Services
                             <ArrowRight className="h-5 w-5" />
                         </a>
                         <a
                             href="#about"
                             className="inline-flex items-center justify-center gap-2 border-2 border-white/30 text-white px-8 py-4 rounded-lg font-bold text-base hover:bg-white/10 transition-all hover:scale-105"
                         >
-                            Learn About CAE Global
+                            Learn More
                         </a>
                     </div>
                 </motion.div>
