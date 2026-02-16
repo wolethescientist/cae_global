@@ -71,15 +71,7 @@ export function Hero() {
                     transition={{ duration: 1, ease: "easeOut" }}
                     className="max-w-4xl space-y-6"
                 >
-                    <motion.div
-                        initial={{ opacity: 0, x: -20 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ delay: 0.2, duration: 0.8 }}
-                    >
-                        <span className="inline-block py-1 px-3 rounded-full bg-white/10 border border-white/20 text-[#d4af37] text-sm font-bold tracking-wider uppercase backdrop-blur-md mb-4">
-                            Premium Aviation Services
-                        </span>
-                    </motion.div>
+
 
                     <h1 className="font-serif text-5xl font-bold leading-[1.1] md:text-7xl lg:text-8xl drop-shadow-2xl">
                         Advancing Aviation

@@ -17,12 +17,6 @@ const clients = [
         height: 80,
     },
     {
-        name: "U.S. Department of Defense",
-        logo: "/images/dod.png",
-        width: 90,
-        height: 90,
-    },
-    {
         name: "U.S. Army",
         logo: "/images/army.png",
         width: 80,
@@ -44,10 +38,10 @@ export function Clients() {
 
             <div className="relative flex overflow-x-hidden group">
                 <div className="flex animate-marquee whitespace-nowrap gap-16 items-center">
-                    {/* First set of logos */}
+                    {/* Set 1 */}
                     {clients.map((client, index) => (
                         <div
-                            key={index}
+                            key={`s1-${index}`}
                             className="flex flex-col items-center justify-center gap-4 min-w-[200px] transition-all duration-500"
                         >
                             <div className="relative h-24 w-24 flex items-center justify-center">
@@ -65,10 +59,52 @@ export function Clients() {
                         </div>
                     ))}
 
-                    {/* Duplicate set for infinite loop */}
+                    {/* Set 2 */}
                     {clients.map((client, index) => (
                         <div
-                            key={`dup-${index}`}
+                            key={`s2-${index}`}
+                            className="flex flex-col items-center justify-center gap-4 min-w-[200px] transition-all duration-500"
+                        >
+                            <div className="relative h-24 w-24 flex items-center justify-center">
+                                <Image
+                                    src={client.logo}
+                                    alt={client.name}
+                                    width={client.width}
+                                    height={client.height}
+                                    className="object-contain max-h-full max-w-full"
+                                />
+                            </div>
+                            <p className="text-xs font-bold text-gray-500 uppercase tracking-wider text-center max-w-[150px] whitespace-normal">
+                                {client.name}
+                            </p>
+                        </div>
+                    ))}
+
+                    {/* Set 3 */}
+                    {clients.map((client, index) => (
+                        <div
+                            key={`s3-${index}`}
+                            className="flex flex-col items-center justify-center gap-4 min-w-[200px] transition-all duration-500"
+                        >
+                            <div className="relative h-24 w-24 flex items-center justify-center">
+                                <Image
+                                    src={client.logo}
+                                    alt={client.name}
+                                    width={client.width}
+                                    height={client.height}
+                                    className="object-contain max-h-full max-w-full"
+                                />
+                            </div>
+                            <p className="text-xs font-bold text-gray-500 uppercase tracking-wider text-center max-w-[150px] whitespace-normal">
+                                {client.name}
+                            </p>
+                        </div>
+                    ))}
+
+                    {/* Set 4 */}
+                    {clients.map((client, index) => (
+                        <div
+                            key={`s4-${index}`}
                             className="flex flex-col items-center justify-center gap-4 min-w-[200px] transition-all duration-500"
                         >
                             <div className="relative h-24 w-24 flex items-center justify-center">
