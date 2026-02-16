@@ -33,21 +33,6 @@ export function Hero() {
                     transition={{ duration: 1, ease: "easeOut" }}
                     className="max-w-4xl space-y-6"
                 >
-                    {/* Logo */}
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.8 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 0.8, delay: 0.2 }}
-                    >
-                        <Image
-                            src="/images/cae-logo.svg"
-                            alt="CAE Global LLC"
-                            width={220}
-                            height={80}
-                            className="mb-4 brightness-0 invert"
-                        />
-                    </motion.div>
-
                     <h1 className="font-serif text-5xl font-bold leading-[1.1] md:text-7xl lg:text-8xl">
                         Elevating Edo State
                         <br />
