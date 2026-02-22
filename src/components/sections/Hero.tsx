@@ -82,9 +82,10 @@ export function Hero() {
                     </h1>
 
                     <p className="text-lg text-gray-200 md:text-xl max-w-2xl leading-relaxed drop-shadow-md font-light">
-                        CAE Global LLC delivers world-class aviation training, simulation
-                        technology, and strategic aircraft services to governments and
-                        organizations worldwide.
+                        CAE Global delivers world-class aviation training, advanced simulation
+                        technologies, and strategic aircraft services to governments and
+                        organizations worldwide through its global network of premier
+                        training facilities.
                     </p>
 
                     <div className="flex flex-col gap-4 sm:flex-row pt-6">
