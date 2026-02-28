@@ -66,7 +66,7 @@ export function Footer() {
                         </h4>
                         <div className="text-gray-400 text-sm space-y-1">
                             <p>info@caegloballlc.com</p>
-                            <p>+1 (813) 885-7481</p>
+                            <p>+1 (302) 394-7463</p>
                         </div>
                     </div>
                 </div>

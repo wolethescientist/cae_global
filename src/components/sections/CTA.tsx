@@ -40,7 +40,7 @@ export function CTA() {
                             <ArrowRight className="h-5 w-5" />
                         </a>
                         <a
-                            href="tel:+18002234625"
+                            href="tel:+13023947463"
                             className="inline-flex items-center gap-2 border-2 border-white/30 text-white px-8 py-4 rounded-lg font-bold text-base hover:bg-white/10 transition-all hover:scale-105"
                         >
                             <Phone className="h-5 w-5" />

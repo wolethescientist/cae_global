@@ -44,7 +44,7 @@ export function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="font-bold text-[#0a192f] mb-1">Phone</h4>
-                                    <p className="text-gray-600">+1 (813) 885-7481</p>
+                                    <p className="text-gray-600">+1 (302) 394-7463</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-4">
